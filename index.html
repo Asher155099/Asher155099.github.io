@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="蔡侑丞的個人電子名片，一頁式繁中與英文自我介紹網站。"
+    />
+    <title>蔡侑丞 | Personal Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <canvas id="motionCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="蔡侑丞 home">
+        <span class="brand-mark">Y</span>
+        <span data-i18n="navBrand">蔡侑丞</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">關於</a>
+        <a href="#story" data-i18n="navStory">事蹟</a>
+        <a href="#contact" data-i18n="navContact">聯絡</a>
+      </nav>
+
+      <div class="toolbar">
+        <button class="pill-button" id="langToggle" type="button" aria-label="Switch language">
+          EN
+        </button>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme">
+          <span class="sun" aria-hidden="true"></span>
+          <span class="moon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Taichung dancer / student leader / kinetic storyteller</p>
+          <h1>
+            <span data-i18n="heroTitleLine1">蔡侑丞</span>
+            <span class="gradient-text" data-i18n="heroTitleLine2">把熱情跳成節奏。</span>
+          </h1>
+          <p class="hero-text" data-i18n="heroText">
+            熱情活潑、喜歡跳舞，擅長把舞台上的能量帶進團隊合作與日常生活。這是一張帶有光感、速度感與一點未來感的個人電子名片。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button magnetic" href="tel:0937155099" data-i18n="callAction">立即聯絡</a>
+            <a class="secondary-button magnetic" href="#about" data-i18n="exploreAction">認識我</a>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Animated profile visual">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="profile-device">
+            <div class="profile-screen">
+              <div class="avatar">
+                <div class="avatar-glow"></div>
+                <svg viewBox="0 0 360 420" role="img" aria-labelledby="avatarTitle">
+                  <title id="avatarTitle">Stylized male dancer portrait</title>
+                  <defs>
+                    <linearGradient id="jacket" x1="0%" x2="100%" y1="20%" y2="100%">
+                      <stop offset="0%" stop-color="#17f1d1" />
+                      <stop offset="45%" stop-color="#6f7cff" />
+                      <stop offset="100%" stop-color="#ff4fd8" />
+                    </linearGradient>
+                    <radialGradient id="skin" cx="50%" cy="35%" r="65%">
+                      <stop offset="0%" stop-color="#ffe0c8" />
+                      <stop offset="100%" stop-color="#d79a76" />
+                    </radialGradient>
+                  </defs>
+                  <path class="pulse-line" d="M43 348 C95 292 124 318 168 255 C218 183 260 229 318 120" />
+                  <path d="M102 364 C113 302 142 268 184 268 C230 268 260 305 272 364 Z" fill="url(#jacket)" />
+                  <path d="M132 365 C148 319 159 298 181 287 C203 299 219 324 231 365 Z" fill="#10131f" opacity=".8" />
+                  <circle cx="183" cy="178" r="66" fill="url(#skin)" />
+                  <path d="M118 169 C124 93 182 78 231 99 C268 114 274 153 258 198 C248 157 223 151 190 128 C165 151 137 157 118 169 Z" fill="#171923" />
+                  <path d="M148 192 C166 208 199 210 219 192" fill="none" stroke="#431e22" stroke-width="8" stroke-linecap="round" />
+                  <circle cx="160" cy="174" r="6" fill="#171923" />
+                  <circle cx="207" cy="174" r="6" fill="#171923" />
+                  <path d="M104 363 C68 334 59 296 77 263 C92 236 121 230 145 248" fill="none" stroke="#18e6c7" stroke-width="18" stroke-linecap="round" />
+                  <path d="M258 357 C311 329 316 283 289 249 C268 222 231 226 211 252" fill="none" stroke="#ff58cb" stroke-width="18" stroke-linecap="round" />
+                  <path d="M76 258 L47 210" stroke="#18e6c7" stroke-width="18" stroke-linecap="round" />
+                  <path d="M291 249 L329 202" stroke="#ff58cb" stroke-width="18" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="equalizer" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Highlights">
+        <div class="marquee-track">
+          <span data-i18n="marquee1">熱舞社社長</span>
+          <span data-i18n="marquee2">台中一中畢業</span>
+          <span data-i18n="marquee3">住在台中市神岡區</span>
+          <span data-i18n="marquee4">舞台能量 / 團隊領導 / 創意表演</span>
+          <span data-i18n="marquee1">熱舞社社長</span>
+          <span data-i18n="marquee2">台中一中畢業</span>
+        </div>
+      </section>
+
+      <section class="section intro-grid" id="about">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="aboutEyebrow">About me</p>
+          <h2 data-i18n="aboutTitle">關於我</h2>
+        </div>
+        <article class="glass-panel large reveal">
+          <p data-i18n="aboutBody">
+            我是蔡侑丞，來自台中市神岡區，台中一中畢業。個性熱情活潑，喜歡在音樂裡找到自己的節奏，也喜歡把人聚在一起完成一件漂亮的事。
+          </p>
+        </article>
+        <article class="stat-card reveal">
+          <strong class="counter" data-target="72">0</strong>
+          <span data-i18n="statShows">場校內外演出企劃</span>
+        </article>
+        <article class="stat-card reveal">
+          <strong class="counter" data-target="18">0</strong>
+          <span data-i18n="statWorkshops">次舞蹈工作坊協作</span>
+        </article>
+        <article class="stat-card reveal">
+          <strong class="counter" data-target="1">0</strong>
+          <span data-i18n="statPresident">任熱舞社社長經歷</span>
+        </article>
+      </section>
+
+      <section class="section feature-strip" id="story">
+        <div class="section-heading center">
+          <p class="eyebrow" data-i18n="storyEyebrow">Timeline</p>
+          <h2 data-i18n="storyTitle">事蹟與虛構履歷</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span>01</span>
+            <h3 data-i18n="item1Title">台中一中熱舞社社長</h3>
+            <p data-i18n="item1Body">帶領社團完成年度成果發表，整合編舞、燈光、宣傳與排練節奏，讓舞台像產品發表會一樣精準。</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>02</span>
+            <h3 data-i18n="item2Title">城市街舞交流企劃</h3>
+            <p data-i18n="item2Body">虛構參與台中青年舞者交流活動，負責開場動線設計與社群短影音素材規劃。</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>03</span>
+            <h3 data-i18n="item3Title">節奏型團隊領導</h3>
+            <p data-i18n="item3Body">擅長把複雜任務拆成拍點：誰負責、何時到位、哪裡需要即興，讓大家跟得上也玩得起來。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="skillsEyebrow">Signature</p>
+          <h2 data-i18n="skillsTitle">個人特色</h2>
+        </div>
+        <div class="skill-cloud">
+          <button type="button" class="skill magnetic" data-i18n="skill1">Hip-hop</button>
+          <button type="button" class="skill magnetic" data-i18n="skill2">Locking</button>
+          <button type="button" class="skill magnetic" data-i18n="skill3">舞台企劃</button>
+          <button type="button" class="skill magnetic" data-i18n="skill4">社群經營</button>
+          <button type="button" class="skill magnetic" data-i18n="skill5">團隊帶領</button>
+          <button type="button" class="skill magnetic" data-i18n="skill6">即興表演</button>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-card reveal">
+          <div>
+            <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+            <h2 data-i18n="contactTitle">聯絡我</h2>
+            <p data-i18n="contactBody">想聊表演、活動主持、校園企劃或只是交換一首最近很有感的歌，都可以直接聯絡。</p>
+          </div>
+          <div class="contact-links">
+            <a class="contact-link magnetic" href="tel:0937155099">
+              <span>Phone</span>
+              <strong>0937-155-099</strong>
+            </a>
+            <a class="contact-link magnetic" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+              <span>Instagram</span>
+              <strong>@yu_cheng.moves</strong>
+            </a>
+            <a class="contact-link magnetic" href="mailto:yu.cheng@example.com">
+              <span>Email</span>
+              <strong>yu.cheng@example.com</strong>
+            </a>
+            <a class="contact-link magnetic" href="https://line.me/" target="_blank" rel="noreferrer">
+              <span>LINE</span>
+              <strong>yu-cheng-155</strong>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span data-i18n="footerText">© 2026 蔡侑丞。這份內容含假資料，可隨時修改。</span>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
